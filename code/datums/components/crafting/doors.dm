@@ -23,3 +23,17 @@
 	time = 30 SECONDS
 	category = CAT_DOORS
 	one_per_turf = TRUE
+
+/datum/crafting_recipe/security_poddoor
+	name = "Security Door"
+	reqs = list(
+		/obj/item/stack/sheet/plasteel = 15,
+		/obj/item/stack/sheet/mineral/plastitanium = 15,
+		/obj/item/stack/cable_coil = 30,
+		/obj/item/electronics/airlock = 1,
+	)
+	result = /obj/machinery/door/poddoor/securitydoor/preopen
+	tool_behaviors = list(TOOL_SCREWDRIVER, TOOL_MULTITOOL, TOOL_WIRECUTTER, TOOL_WELDER)
+	time = 45 SECONDS
+	category = CAT_DOORS
+	one_per_turf = TRUE
