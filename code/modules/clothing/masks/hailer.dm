@@ -71,7 +71,7 @@ GLOBAL_LIST_INIT(hailer_phrases, list(
 	///Whether the hailer is emagged or not
 	var/safety = TRUE
 	///Wheter the hailer will hail pointed targets
-	var/auto_hail = TRUE
+	var/auto_hail = FALSE
 	fishing_modifier = 0
 
 /obj/item/clothing/mask/gas/sechailer/item_ctrl_click(mob/user)
